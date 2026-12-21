@@ -19,7 +19,7 @@ export default function Hero() {
 
             {/* Name */}
             <h1 className="text-[clamp(2rem,10vw,3rem)] leading-none font-extrabold tracking-[-0.065em] sm:text-6xl md:text-[6vw] xl:text-[78px]">
-              Charlie Thao
+              Charlie C. Thao
             </h1>
 
             {/* Job title */}
