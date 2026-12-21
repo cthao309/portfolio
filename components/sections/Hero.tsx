@@ -103,7 +103,7 @@ export default function Hero() {
                 fill
                 priority
                 sizes="(max-width: 768px) 85vw, 408px"
-                className="object-cover object-top"
+                className="object-contain object-bottom scale-[1.35] origin-[50%_15%]"
               />
             </div>
           </div>
