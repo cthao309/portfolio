@@ -63,7 +63,7 @@ export default function Experience() {
                 </div>
 
                 {/* Role and description */}
-                <div className="col-start-2 md:col-start-3">
+                <div className="col-span-2 mt-2 md:col-span-1 md:col-start-3 md:mt-0">
                   <h4 className="text-lg leading-tight font-bold tracking-tight lg:text-xl">
                     {experience.role}
                   </h4>

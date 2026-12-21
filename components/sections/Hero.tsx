@@ -18,17 +18,17 @@ export default function Hero() {
             </div>
 
             {/* Name */}
-            <h1 className="text-5xl leading-none font-extrabold tracking-[-0.065em] sm:text-6xl md:text-[6vw] xl:text-[78px]">
+            <h1 className="text-[clamp(2rem,10vw,3rem)] leading-none font-extrabold tracking-[-0.065em] sm:text-6xl md:text-[6vw] xl:text-[78px]">
               Charlie Thao
             </h1>
 
             {/* Job title */}
-            <h2 className="mt-2 text-2xl leading-tight font-bold tracking-[-0.04em] text-primary md:text-[2.55vw] xl:text-[32px]">
+            <h2 className="mt-2 text-[clamp(1rem,4.8vw,1.5rem)] leading-tight font-bold tracking-[-0.04em] text-primary md:text-[2.55vw] xl:text-[32px]">
               Full-Stack Software Engineer
             </h2>
 
             {/* Introduction */}
-            <p className="mt-3 max-w-[490px] text-lg leading-[1.4] tracking-[-0.02em] lg:text-[22px]">
+            <p className="mt-3 max-w-[490px] text-base leading-[1.5] tracking-[-0.02em] md:text-lg md:leading-[1.4] lg:text-[22px]">
               I specialize in building internal tools and AI-powered
               applications that simplify workflows, improve productivity, and
               help people find information they can trust.
