@@ -13,7 +13,27 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Charlie Thao | Full-Stack Software Engineer",
   description:
-    "Full-Stack Software Engineer specializing in internal tools, web applications, and AI-powered solutions.",
+    "Charlie Thao is a San Francisco-based Full-Stack Software Engineer specializing in React, Next.js, TypeScript, internal tools and AI-powered applications.",
+  authors: [{ name: "Charlie Thao" }],
+  creator: "Charlie Thao",
+  openGraph: {
+    title: "Charlie Thao | Full-Stack Software Engineer",
+    description:
+      "Explore my software engineering experience, projects and technical skills.",
+    type: "website",
+    siteName: "Charlie Thao",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary",
+    title: "Charlie Thao | Full-Stack Software Engineer",
+    description:
+      "Explore my software engineering experience, projects and technical skills.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
@@ -24,8 +44,17 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} antialiased`}>
+        <a
+          href="#main-content"
+          className="sr-only z-50 rounded-lg bg-primary px-5 py-3 text-white focus:not-sr-only focus:fixed focus:top-4 focus:left-4"
+        >
+          Skip to main content
+        </a>
+
         <Header />
+
         {children}
+
         <Footer />
       </body>
     </html>

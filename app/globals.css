@@ -59,3 +59,14 @@ button {
     transition: none;
   }
 }
+
+/* Keyboard accessibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 4px;
+}
+
+footer a:focus-visible {
+  outline-color: #ffffff;
+}
