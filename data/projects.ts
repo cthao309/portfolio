@@ -3,9 +3,10 @@ import type { Project } from "@/types/project";
 export const projects: Project[] = [
   {
     id: "plant-ai",
-    title: "Plant and Herb Identification AI",
+    title: "Plant and Herb AI",
+    role: "Full-Stack Developer",
     description:
-      "Built a plant identification system integrating PlantNet and Google Gemini with automated evidence retrieval, ranking, and AI response validation.",
+      "Built an app that identifies plants from photos, ranks scientific evidence from PubMed, and checks AI-generated summaries against the sources.",
     image: "/images/projects/plant-ai.png",
     liveUrl: "https://plant-ai-delta.vercel.app/",
     githubUrl: "https://github.com/cthao309/plant-ai",
@@ -13,13 +14,18 @@ export const projects: Project[] = [
   {
     id: "jolt",
     title: "JOLT",
+    role: "Software Engineer",
     description:
-      "Collaborated on an offline search engine using Node.js, Express.js, Apache Solr, and NGINX to process and index PDFs, Word documents, videos, and Stack Overflow data for students without internet access.",
+      "Helped develop an offline search engine so students without internet access could search PDFs, Word documents, videos, and a Stack Overflow archive.",
     image: "/images/projects/jolt.png",
   },
   {
-    id: "coming-soon",
-    title: "Coming soon",
-    comingSoon: true,
+    id: "goso",
+    title: "GOSO",
+    role: "Web Developer",
+    description:
+      "Helped build Getting Out & Staying Out, a searchable guide to housing, mental health services, and community support for people returning to San Francisco after incarceration.",
+    image: "/images/projects/goso.png",
+    liveUrl: "https://sf-goso.vercel.app/",
   },
 ];
